@@ -57,11 +57,13 @@ dependencies = [
     "prometheus-api-client==0.6.0",
     "pydo==0.24.0",
     "semgrep==1.159.0",
-    "frappe-mcp @ git+https://github.com/frappe/mcp",
     "setuptools==80.9.0",
 ]
 
 [project.optional-dependencies]
+mcp = [
+    "frappe-mcp @ git+https://github.com/frappe/mcp",
+]
 dev = [
     "pre-commit",
     "ruff==0.14.2",
