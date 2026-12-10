@@ -45,10 +45,9 @@ jobs:
             # pkg_resources. The dropbox, google-api-python-client,
             # google-api-core and passlib that fc-prod pins import it.
             GHSA-xmj3-9gf7-h52w PYSEC-2026-3447
-            # PyJWT 2.12.1, mcp 1.23.3, opentelemetry-api 1.37.0, wcmatch
-            # 8.5.2: semgrep 1.159.0 pins them. wcmatch 11.2 also needs
-            # Python 3.11+. Newer semgrep pins tomli~=2.4 and click~=8.4,
-            # and fc-prod pins tomli~=2.0.1 and Click~=8.1.7.
+            # Transitive Semgrep advisories. Semgrep 1.189.0 pins
+            # PyJWT>=2.15, mcp==1.29.0, opentelemetry~=1.45.2, wcmatch~=8.3,
+            # Click~=8.4.2 and tomli~=2.4.0, compatible with Frappe 16.
             CVE-2026-59951 CVE-2026-114603 CVE-2026-116684 CVE-2026-116685
             CVE-2026-116686 GHSA-pxh4-856f-4h89 PYSEC-2026-175
             PYSEC-2026-176 PYSEC-2026-177 PYSEC-2026-178 PYSEC-2026-179
